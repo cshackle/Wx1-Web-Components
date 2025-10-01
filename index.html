@@ -7,10 +7,14 @@
     <title>Vite + Lit + TS</title>
     <link rel="stylesheet" href="./src/index.css" />
     <script type="module" src="/src/my-element.ts"></script>
+    <script type="module" src="/src/hello-world.ts"></script>
+    <script type="module" src="/src/admin-actions.ts"></script>
   </head>
   <body>
     <my-element>
+      <hello-world>myprop="set in html" mystate="set in html"</hello-world>
       <h1>Vite + Lit</h1>
+      <admin-actions token="Replace with the token value from the GraphQL Workbench"></admin-actions>
     </my-element>
   </body>
 </html>
